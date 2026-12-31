@@ -14,14 +14,8 @@ import {
   Select,
 } from "@sanity/ui";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import {
-  useClient,
-  useCurrentUser,
-  useDataset,
-  useProjectId,
-  useDocumentSyncState,
-  useSchema,
-} from "sanity";
+import { useClient, useCurrentUser, useDataset, useProjectId, useSchema } from "sanity";
+import { useDocumentSyncState } from "sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy";
 import { useRouter } from "sanity/router";
 import { FindingCard } from "./finding-card.js";
 import { fieldLabel } from "./field-label.js";

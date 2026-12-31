@@ -15,9 +15,10 @@ permissions described below before a team rollout.
 
 - A Sanity Studio codebase and access to its `sanity.config.ts`. Install in the package that owns
   Studio, including when Studio is embedded in a Next.js application.
-- Node.js 22.12+, Sanity `^6.16.0`, React and React DOM `^19.2.8`, styled-components `^6.1.15`.
-  Verified with Sanity 6.16.0 and React 19.2.8. Older major versions are not supported by this release;
-  do not force installation or upgrade an existing Studio without reviewing its other plugins.
+- Node.js 22.12+, Sanity `^6.28.0 || ^7.0.0`, React and React DOM `^19.2.2`, styled-components
+  `^6.1.15`. Verified with Sanity 6.28.0 and 7.1.0 and React 19.3.1. Older versions are not
+  supported by this release; do not force installation or upgrade an existing Studio without
+  reviewing its other plugins.
 - A SiteOS Organization and Project with SEO attached to the intended environment. The connecting
   person needs SiteOS Owner/Admin access and permission to write the connection document in Sanity.
 - A SiteOS deployment with the Studio API. AI Text checks additionally require enabled content
